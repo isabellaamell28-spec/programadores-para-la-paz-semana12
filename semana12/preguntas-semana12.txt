@@ -1,11 +1,11 @@
 Pregunta 1:
-Una herramienta sencilla para que la comunidad registre apoyos a una causa y genere una petición formal.
+Respuesta: B
 
 Pregunta 2:
-Transformar la información registrada en un documento oficial que pueda compartirse o presentarse.
+Respuesta: B
 
 Pregunta 3:
-Para proteger la privacidad de las personas y evitar almacenar datos innecesarios.
+Respuesta: A
 
 Pregunta 4:
-Enviar notificaciones automáticas cuando ocurra un evento importante en la plataforma.
+Respuesta: A 
