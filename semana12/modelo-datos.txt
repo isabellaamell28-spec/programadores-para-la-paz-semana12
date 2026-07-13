@@ -1,0 +1,17 @@
+Entidad: Causa
+
+id: Identificador de la causa.
+titulo: Nombre de la causa.
+descripcion: Explicación del problema.
+fecha: Fecha de creación.
+
+La entidad Causa almacena la información principal de cada petición.
+
+Entidad: Apoyo
+
+id: Identificador del apoyo.
+causa_id: Relación con la causa.
+nombre: Nombre del ciudadano que apoya.
+fecha: Fecha del apoyo.
+
+La entidad Apoyo permite registrar las personas que respaldan una causa.

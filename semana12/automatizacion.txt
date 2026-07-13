@@ -1,0 +1,11 @@
+Evento:
+Un ciudadano registra un nuevo apoyo a una causa.
+
+Automatización:
+El sistema envía automáticamente una notificación informando que la causa recibió un nuevo apoyo.
+
+Mensaje:
+"La causa ha recibido un nuevo respaldo ciudadano."
+
+Información que no debe enviarse:
+Números de documento, direcciones, teléfonos, correos electrónicos ni otros datos personales de los participantes.
